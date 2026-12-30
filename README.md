@@ -18,7 +18,6 @@ La page « Administrations publiques » et la fonction à temps partagé sont pr
 
 ## Avant la mise en ligne
 
-- Compléter l'adresse postale. Pour trouver les endroits concernés : `grep -rn 'class="todo"' site`
 - Relire la durée de conservation et le relais Gmail dans `protection-des-donnees.html`.
 
 ## Mettre en ligne chez Infomaniak

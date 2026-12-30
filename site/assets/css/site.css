@@ -234,8 +234,6 @@ dl.cv dd{margin:0}
 .page-head h1{max-width:22ch}
 .prose h2{margin-top:2.4rem}
 .prose h2:first-child{margin-top:0}
-/* Donnée légale encore manquante : à retirer une fois complétée */
-.todo{background:#ffe7cc;color:#5a2a00;padding:2px 6px;border-radius:4px}
 
 /* Pied de page */
 .foot{border-top:1px solid var(--line);background:var(--bg);padding-block:48px 32px}
