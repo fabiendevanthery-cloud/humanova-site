@@ -1,32 +1,25 @@
 # Site HUMANOVA
 
-Site vitrine statique de humanova.ch. Le dossier `site/` contient exactement ce qui va en ligne : aucun programme à lancer, aucune base de données, aucun cookie.
+Site vitrine statique de [humanova.ch](https://humanova.ch), publié avec GitHub Pages depuis le dossier `docs/`. Aucune base de données, aucun cookie.
 
-## Pages
+## Mise en ligne
 
-| Fichier | Page |
-|---|---|
-| `index.html` | Accueil |
-| `offres.html` | Offres : accompagnement des transformations, diagnostic de coopération |
-| `approche.html` | Approche |
-| `a-propos.html` | Qui je suis |
-| `contact.html` | Contact |
-| `mentions-legales.html`, `protection-des-donnees.html` | Pages légales |
-| `404.html` | Page introuvable |
+Dans GitHub : Settings, Pages, « Deploy from a branch », branche par défaut, dossier `/docs`. Chaque modification envoyée sur cette branche met le site à jour.
 
-La page « Administrations publiques » et la fonction à temps partagé sont prévues pour plus tard.
+Le fichier `docs/CNAME` contient le nom de domaine : ne pas le supprimer.
 
-## Avant la mise en ligne
+## Domaine (zone DNS chez Infomaniak)
 
-- Relire la durée de conservation et le relais Gmail dans `protection-des-donnees.html`.
+| Type | Nom | Valeur |
+|---|---|---|
+| A | humanova.ch | 185.199.108.153 |
+| A | humanova.ch | 185.199.109.153 |
+| A | humanova.ch | 185.199.110.153 |
+| A | humanova.ch | 185.199.111.153 |
+| CNAME | www | fabiendevanthery-cloud.github.io |
 
-## Mettre en ligne chez Infomaniak
-
-1. Activer un hébergement pour humanova.ch dans le Manager. L'offre Starter gratuite (site statique, 10 Mo) suffit : le site pèse moins de 2 Mo.
-2. Sauvegarder l'ancien site.
-3. Copier le contenu de `site/` à la racine web du site, fichier caché `.htaccess` compris.
-4. Vérifier que le certificat SSL est actif et que `www.humanova.ch` mène au même site.
+Les enregistrements MX et TXT servent à la messagerie : ne pas y toucher.
 
 ## Modifier
 
-L'en-tête et le pied de page sont répétés dans chaque page : un changement de menu se fait dans tous les fichiers HTML. Les couleurs et les polices sont au début de `site/assets/css/site.css`.
+L'en-tête et le pied de page sont répétés dans chaque page : un changement de menu se fait dans tous les fichiers HTML. Les couleurs et les polices sont au début de `docs/assets/css/site.css`.
