@@ -22,7 +22,7 @@ La page « Administrations publiques » et la fonction à temps partagé sont pr
 
 ## Mettre en ligne chez Infomaniak
 
-1. Réactiver l'hébergement web de humanova.ch dans le Manager s'il est toujours bloqué.
+1. Activer un hébergement pour humanova.ch dans le Manager. L'offre Starter gratuite (site statique, 10 Mo) suffit : le site pèse moins de 2 Mo.
 2. Sauvegarder l'ancien site.
 3. Copier le contenu de `site/` à la racine web du site, fichier caché `.htaccess` compris.
 4. Vérifier que le certificat SSL est actif et que `www.humanova.ch` mène au même site.
